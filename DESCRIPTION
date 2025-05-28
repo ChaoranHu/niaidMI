@@ -1,0 +1,27 @@
+Package: niaidMI
+Title: Markov Model Multiple Imputation for NIAID OS
+Version: 1.1.0
+Date: 2022-02-11
+Authors@R: c(
+  person(
+    family = "Morris",
+    given = "Nathan",
+    email = "morris_nathan@lilly.com",
+    role = c("aut", "cre")),
+  person(
+    family = "Hu",
+    given = "Chaoran",
+    email = "hu_chaoran@lilly.com",
+    role = c("aut")),
+  person(
+    family = "Eli Lilly and Company",
+    role = "cph"))
+Description: The implementation of Markov Model Multiple Imputation
+  with the application to COVID-19 scale, NIAID OS.
+License: MIT + file LICENSE
+Depends:
+  R (>= 3.5.0)
+Suggests: testthat
+Imports: Rcpp (>= 1.0.3)
+LinkingTo: Rcpp
+RoxygenNote: 7.1.2
