@@ -33,3 +33,7 @@ Please check the documentation and help file within this package.
 * Nathan Morris, <morris_nathan@lilly.com>
 * Chaoran Hu, <hu_chaoran@lilly.com>
 
+## License
+
+This package is licensed under the
+[MIT + No Capture License (MITNC-1.1)](LICENSE).

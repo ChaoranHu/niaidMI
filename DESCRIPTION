@@ -18,7 +18,7 @@ Authors@R: c(
     role = "cph"))
 Description: The implementation of Markov Model Multiple Imputation
   with the application to COVID-19 scale, NIAID OS.
-License: MIT + file LICENSE
+License: file LICENSE
 Depends:
   R (>= 3.5.0)
 Suggests: testthat
